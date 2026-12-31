@@ -1,6 +1,6 @@
 # Specific Heat Fitting Studio
 
-**Specific Heat Fitting Studio v2.0** · Specific heat fitting: electronic, lattice, magnetic and Schottky terms.
+**Specific Heat Fitting Studio v2.1.1** · Specific heat fitting: electronic, lattice, magnetic and Schottky terms.
 
 ## Quick start
 
